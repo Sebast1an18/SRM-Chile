@@ -247,3 +247,34 @@ footer img{height:44px;margin:0 auto 12px}
 .cm-ar{color:var(--accent);font-size:1.3rem}
 body.cm-lock{overflow:hidden}
 @media(max-width:430px){.cm-box{padding:30px 16px 18px}.cm-it{gap:12px;padding:12px}.cm-ic{width:46px;height:46px}.cm-tx small{font-size:.78rem}.cm-ar{display:none}}
+
+
+/* ---- retoques visuales (diciembre 2026) ---- */
+::selection{background:var(--accent2);color:#fff}
+html{scrollbar-color:var(--accent2) var(--bg2)}
+::-webkit-scrollbar{width:10px}
+::-webkit-scrollbar-track{background:var(--bg2)}
+::-webkit-scrollbar-thumb{background:linear-gradient(var(--accent2),var(--accent));border-radius:10px}
+#progress{position:fixed;top:0;left:0;right:0;height:3px;z-index:300;transform-origin:0 50%;transform:scaleX(0);background:linear-gradient(90deg,var(--accent2),var(--gold));pointer-events:none}
+.nav a.l{position:relative}
+.nav a.l::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:1px;background:var(--gold);transform:scaleX(0);transform-origin:left;transition:transform .35s}
+.nav a.l:hover::after{transform:scaleX(1)}
+.divider{box-shadow:0 0 16px var(--gold)}
+.feat{position:relative;overflow:hidden}
+.feat::before{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:linear-gradient(90deg,transparent,var(--accent2),var(--gold),transparent);opacity:.75}
+.feat.open{border-color:var(--accent);box-shadow:var(--shadow),0 0 70px -24px var(--accent2)}
+.badge{background:color-mix(in srgb,var(--accent) 10%,transparent)}
+.badge.live::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:#2ecc71;margin-right:8px;animation:pulso 2s infinite}
+@keyframes pulso{0%{box-shadow:0 0 0 0 rgba(46,204,113,.6)}70%{box-shadow:0 0 0 9px rgba(46,204,113,0)}100%{box-shadow:0 0 0 0 rgba(46,204,113,0)}}
+.live-row{display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin:-8px 0 24px}
+.live-row .note{color:var(--muted);font-size:.85rem}
+.btn.live{padding:12px 26px}
+.feat.single .arrow,.feat.single .counter,.feat.single .thumbs{display:none}
+.work .shot::after{content:"";position:absolute;inset:auto 0 0 0;height:40%;background:linear-gradient(transparent,rgba(7,5,13,.28));pointer-events:none}
+.chip{transition:.3s}
+.chip:hover{border-color:var(--accent);color:var(--text);transform:translateY(-1px)}
+.service{position:relative;overflow:hidden}
+.service::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:linear-gradient(var(--gold),var(--accent2));opacity:.8}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+.feat-head{flex-wrap:nowrap}
+.feat-head>div:first-child{min-width:0}
