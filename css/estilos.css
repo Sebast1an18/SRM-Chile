@@ -278,3 +278,15 @@ html{scrollbar-color:var(--accent2) var(--bg2)}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
 .feat-head{flex-wrap:nowrap}
 .feat-head>div:first-child{min-width:0}
+
+/* comparación landing vs plataforma */
+.vs{margin:22px 0 6px}
+.vs h4{margin-bottom:12px}
+.vs-cols{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.vs-c{border:1px solid var(--line,rgba(255,255,255,.14));border-radius:14px;padding:16px 18px;background:rgba(127,127,127,.06)}
+.vs-c.on{border-color:var(--gold,#d4af37);box-shadow:0 0 0 1px var(--gold,#d4af37) inset}
+.vs-c b{display:block;font-size:1.05rem}
+.vs-t{display:block;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;opacity:.7;margin:2px 0 8px}
+.vs-c p,.vs-n{margin:0;line-height:1.55}
+.vs-n{margin-top:12px;opacity:.85;font-size:.95rem}
+@media(max-width:700px){.vs-cols{grid-template-columns:1fr}}

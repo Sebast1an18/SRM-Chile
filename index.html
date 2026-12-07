@@ -11,7 +11,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
 <style>.burger-li,.mnav{display:none}@media(max-width:720px){.burger-li{display:block}.nav ul .l-item{display:none}}</style>
-<link rel="stylesheet" href="css/estilos.css?v=3">
+<link rel="stylesheet" href="css/estilos.css?v=5">
 </head>
 <body>
 <canvas id="stars"></canvas>
@@ -171,22 +171,23 @@
   <div class="chips"><span class="chip">PHP 8</span><span class="chip">MariaDB</span><span class="chip">PDO</span><span class="chip">dompdf</span><span class="chip">Control de acceso por rol</span><span class="chip">Protección CSRF</span><span class="chip">Cierre por inactividad</span><span class="chip">Límite de intentos de acceso</span></div>
 </div></div>
 </article>
-<article class="feat reveal single" data-key="barberias" data-desc='["Acceso para los trabajadores de la barbería, con el diseño de SRM"]'>
+<article class="feat reveal" data-key="barberias" data-desc='["Inicio de la barbería con promociones, servicios, precios y equipo, en el celular del cliente", "El cliente elige día y hora en un calendario, con feriados y horas libres", "Cada barbero ve sus horas, las marca como atendidas o las cancela, con las promociones aplicadas", "Atenciones, ingresos por servicios y productos, y stock bajo, por barbero", "Descuentos por día, hora, servicio y requisito, que se aplican solos al reservar", "Panel propio de SRM: cada barbería con su período de prueba, plan pagado y suspensión", "Ingreso con usuario y contraseña para barberos y dueños"]'>
   <div class="feat-head" role="button" tabindex="0" aria-expanded="false"><div>
     <span class="badge live">Proyecto destacado · En desarrollo</span>
     <h3>Plataforma para Barberías<small>Sistema de gestión para barberías</small></h3>
   </div><span class="more"><em>Ver proyecto</em><span class="chev" aria-hidden="true">⌄</span></span></div>
   <div class="feat-body"><div class="feat-inner">
-  <p class="intro">Plataforma web para barberías, con acceso para los trabajadores. Es un solo sistema desde el que se administran varias barberías. Ya está publicada en línea y se sigue construyendo: se van sumando módulos.</p>
+  <p class="intro">Plataforma web para barberías: los clientes reservan su hora en línea desde el celular, los barberos llevan su agenda y el dueño administra servicios, promociones, inventario y equipo. SRM administra varias barberías desde un mismo sistema. Ya está en línea y se sigue construyendo.</p>
   <div class="live-row"><a class="btn live" href="https://barberias-srm.srmcl.workers.dev/" target="_blank" rel="noopener">Abrir plataforma en vivo ↗</a><span class="note">Acceso con usuario y contraseña</span></div>
   <div class="viewer" tabindex="0" aria-label="Captura del proyecto">
     <div class="bar"><i></i><i></i><i></i><span class="vTitle"></span></div>
     <div class="stage"><button class="arrow prev" type="button" aria-label="Captura anterior">‹</button><img class="vImg" alt=""><button class="arrow next" type="button" aria-label="Captura siguiente">›</button><span class="counter vCount"></span></div>
   </div>
   <p class="cap-line"><b class="vName"></b> · <span class="vDesc"></span></p>
-  <div class="thumbs"><button class="thumb on" data-n="0" aria-label="Acceso de trabajadores" type="button"><img src="img/barberia-01.jpg" alt="Acceso de trabajadores"></button></div>
-  <div class="feat-cols"><div><h4>Estado actual</h4><ul><li>Publicada en línea y <b>en construcción</b>: se suman funciones por etapas.</li><li><b>Acceso para trabajadores</b> con usuario y contraseña.</li><li>Pensada para <b>administrar varias barberías</b> desde un mismo sistema.</li></ul></div></div>
-  <div class="chips"><span class="chip">Cloudflare</span><span class="chip">Acceso con usuario y contraseña</span><span class="chip">Diseño propio SRM</span></div>
+  <div class="thumbs"><button class="thumb on" data-n="0" aria-label="Cliente: inicio y servicios" type="button"><img src="img/barberia-02.jpg" alt="Cliente: inicio y servicios"></button><button class="thumb" data-n="1" aria-label="Cliente: reserva de hora" type="button"><img src="img/barberia-03.jpg" alt="Cliente: reserva de hora"></button><button class="thumb" data-n="2" aria-label="Barbero: agenda" type="button"><img src="img/barberia-04.jpg" alt="Barbero: agenda"></button><button class="thumb" data-n="3" aria-label="Dueño: resumen" type="button"><img src="img/barberia-05.jpg" alt="Dueño: resumen"></button><button class="thumb" data-n="4" aria-label="Dueño: promociones" type="button"><img src="img/barberia-06.jpg" alt="Dueño: promociones"></button><button class="thumb" data-n="5" aria-label="SRM: administración de barberías" type="button"><img src="img/barberia-07.jpg" alt="SRM: administración de barberías"></button><button class="thumb" data-n="6" aria-label="Acceso de trabajadores" type="button"><img src="img/barberia-01.jpg" alt="Acceso de trabajadores"></button></div>
+  <div class="feat-cols"><div><h4>Para el cliente</h4><ul><li><b>Reserva en línea</b> en 5 pasos: servicio, barbero, día y hora, productos y datos.</li><li>Calendario con feriados de Chile y solo las horas libres.</li><li>Ve las promociones vigentes y revisa sus horas.</li></ul></div><div><h4>Para el barbero</h4><ul><li><b>Agenda</b> con sus horas, para marcarlas atendidas o cancelarlas.</li><li>Sus clientes, sus ventas de productos y su horario.</li></ul></div><div><h4>Para el dueño</h4><ul><li><b>Resumen</b> de atenciones e ingresos por barbero.</li><li>Servicios, <b>promociones</b>, inventario y equipo.</li><li><b>Mi marca:</b> color, logo y datos de contacto del local.</li><li>Auditoría de cada movimiento.</li></ul></div></div>
+  <div class="vs"><h4>¿En qué se diferencia de una landing para barbería?</h4><div class="vs-cols"><div class="vs-c"><b>Landing</b><span class="vs-t">Una vitrina</span><p>Es una página que presenta la barbería: servicios, precios, fotos y un botón a WhatsApp. Atrae clientes nuevos, pero cada hora se agenda a mano, por mensaje.</p></div><div class="vs-c on"><b>Plataforma</b><span class="vs-t">Un sistema de trabajo</span><p>Incluye la vitrina y además resuelve el día a día: el cliente reserva solo, cada barbero ve su agenda, el dueño controla ventas, promociones, inventario y equipo. Se acabaron los cruces de horario y los mensajes para pedir hora.</p></div></div><p class="vs-n">Si solo necesitas que te encuentren y te contacten, basta una landing. Si quieres ordenar la barbería y dejar que los clientes reserven solos, es la plataforma.</p></div>
+  <div class="chips"><span class="chip">Cloudflare</span><span class="chip">Varias barberías en un sistema</span><span class="chip">Reserva en línea</span><span class="chip">Acceso por rol</span><span class="chip">Diseño propio SRM</span></div>
 </div></div>
 </article>
 <div class="lb" id="lb"><button class="arrow prev" id="lbPrev" aria-label="Anterior" type="button">‹</button><img id="lbImg" alt=""><button class="arrow next" id="lbNext" aria-label="Siguiente" type="button">›</button></div>
@@ -231,6 +232,6 @@
   <p>© <span id="year"></span> SRM · Diseño y desarrollo web</p>
 </footer>
 
-<script src="js/app.js?v=4"></script>
+<script src="js/app.js?v=5"></script>
 </body>
 </html>
