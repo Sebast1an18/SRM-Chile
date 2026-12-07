@@ -134,3 +134,10 @@ size();addEventListener('resize',size);
   document.addEventListener('keydown',e=>{if(e.key==='Escape')set(false)});
   window.addEventListener('resize',()=>{if(window.innerWidth>720)set(false)});
 })();
+
+// ---- barra de progreso de lectura ----
+(function(){
+  const b=document.createElement('div');b.id='progress';document.body.prepend(b);
+  function u(){const h=document.documentElement,m=h.scrollHeight-h.clientHeight;b.style.transform='scaleX('+Math.min(1,Math.max(0,m>0?h.scrollTop/m:0))+')'}
+  addEventListener('scroll',u,{passive:true});addEventListener('resize',u);u();
+})();
